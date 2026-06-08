@@ -9,6 +9,9 @@
   },
   "author": "Mobina Alimohammadi",
   "license": "ISC",
+  "engines": {
+    "node": "20.x"
+  },
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
     "parcel": "^2.16.4"
